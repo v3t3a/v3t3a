@@ -1,2 +1,2 @@
-<img width="1280" height="426" alt="tux_samurai" src="https://github.com/user-attachments/assets/9a3273ee-9adc-4ff0-abee-48b16cf40458" />
+<img width="1280" height="432" alt="cozy_lofi_sakura(1)" src="https://github.com/user-attachments/assets/8d072828-590b-4e5b-bb8b-5d3be049e1ad" />
 
