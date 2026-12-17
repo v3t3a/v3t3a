@@ -3,5 +3,5 @@
 
   <br />
 
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2500&pause=1000&color=F4A9C4&center=true&vCenter=true&multiline=true&width=650&height=85&lines=%24+whoami;%3E+Second-Year+Computer+Science+Student" alt="Typing SVG" />
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&duration=3000&pause=1000&color=27F736&multiline=true&width=435&height=140&lines=v3t3a%40here%24+whoami;second-year+computer+science+student" alt="Typing SVG" /></a>
 </div>
